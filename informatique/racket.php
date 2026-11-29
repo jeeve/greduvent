@@ -4,6 +4,14 @@
       <title>racket</title>
       <META NAME="Description" CONTENT="Racket est une implémentation très complète du langage Scheme. Vous trouverez ici quelques exemples de code."/>
 	  <?php include("../includes/header.php"); ?>	
+	  <style>
+		.cadre-code table,
+		.cadre-code pre {
+			background-color: transparent !important;
+			border: 0;
+			border-radius: 0;
+		}
+	  </style>
    </head>
    <body>
       <div class="page-container">
@@ -36,7 +44,7 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 </ul>
 <br>	
 	
-  <table border="0" width="679">
+  <table border="0" width="100%" style="table-layout: fixed;">
 	<tr>
 		<td>
 		<a name="distance-ville"></a><h2 align="center">Distance entre 2 villes 
@@ -44,8 +52,10 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 	</tr>
 	<tr>
 		<td>
-		<div align="center">
-			<table border="0" width="86%" bgcolor="#F6F6F6" cellpadding="5">
+		<div class="row row-cadre">
+			<div class="col-xs-1 col-sm-1"></div>
+			<div class="col-xs-10 col-sm-10 cadre-code fond-table encadrement-table" style="overflow-x: auto;">
+			<table border="0" width="100%" cellpadding="0">
 				<tr>
 					<td>
 					<table border="0" cellpadding="0" cellspacing="0" width="100%" style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: medium; font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; ">
@@ -100,10 +110,12 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 					</td>
 				</tr>
 			</table>
+			</div>
+			<div class="col-xs-1 col-sm-1"></div>
 		</div>
 		</td>
 	</tr>
-	<tr><
+	<tr>
 		<td>
 		&nbsp;</td>
 	</tr>
@@ -114,8 +126,10 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 	</tr>
 	<tr>
 		<td>
-		<div align="center">
-			<table border="0" width="86%" bgcolor="#F6F6F6" cellpadding="5">
+		<div class="row row-cadre">
+			<div class="col-xs-1 col-sm-1"></div>
+			<div class="col-xs-10 col-sm-10 cadre-code fond-table encadrement-table" style="overflow-x: auto;">
+			<table border="0" width="100%" cellpadding="0">
 				<tr>
 					<td>
 					<table border="0" cellpadding="0" cellspacing="0" width="100%" style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: medium; font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; line-height: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; ">
@@ -154,6 +168,8 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 					</td>
 				</tr>
 			</table>
+			</div>
+			<div class="col-xs-1 col-sm-1"></div>
 		</div>
 		</td>
 	</tr>
@@ -168,8 +184,10 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 	</tr>
 	<tr>
 		<td>
-		<div align="center">
-			<table border="0" width="86%" bgcolor="#F6F6F6" cellpadding="5">
+		<div class="row row-cadre">
+			<div class="col-xs-1 col-sm-1"></div>
+			<div class="col-xs-10 col-sm-10 cadre-code fond-table encadrement-table" style="overflow-x: auto;">
+			<table border="0" width="100%" cellpadding="0">
 				<tr>
 					<td>
 					<pre style="margin-top: 0.5em; margin-right: 0px; margin-bottom: 0.5em; margin-left: 0px; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px; line-height: 1.1em; font-family: monospace; color: rgb(0, 0, 0); font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; background-color: rgb(246, 246, 246); "><span class="c1" style="line-height: 13px; color: rgb(102, 153, 51); font-style: italic; "><span style="font-size: 9pt">; To run this program, install Racket http://racket-lang.org/download </span></span><span style="font-size: 9pt">
@@ -198,6 +216,8 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 					</td>
 				</tr>
 			</table>
+			</div>
+			<div class="col-xs-1 col-sm-1"></div>
 		</div>
 		</td>
 	</tr>
@@ -212,8 +232,10 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 	</tr>
 	<tr>
 		<td>
-		<div align="center">
-			<table border="0" width="86%" bgcolor="#F6F6F6" cellpadding="5">
+		<div class="row row-cadre">
+			<div class="col-xs-1 col-sm-1"></div>
+			<div class="col-xs-10 col-sm-10 cadre-code fond-table encadrement-table" style="overflow-x: auto;">
+			<table border="0" width="100%" cellpadding="0">
 				<tr>
 					<td>
 					<pre style="margin-top: 0.5em; margin-right: 0px; margin-bottom: 0.5em; margin-left: 0px; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px; line-height: 1.1em; font-family: monospace; color: rgb(0, 0, 0); font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; background-color: rgb(246, 246, 246); "><span class="c1" style="line-height: 13px; color: rgb(102, 153, 51); font-style: italic; "><span style="font-size: 9pt">; To run this program, install Racket http://racket-lang.org/download </span></span><span style="font-size: 9pt">
@@ -244,6 +266,8 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 					</td>
 				</tr>
 			</table>
+			</div>
+			<div class="col-xs-1 col-sm-1"></div>
 		</div>
 		</td>
 	</tr>
@@ -256,8 +280,10 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 	</tr>
 	<tr>
 		<td>
-		<div align="center">
-			<table border="0" width="80%" bgcolor="#F6F6F6" cellpadding="5">
+		<div class="row row-cadre">
+			<div class="col-xs-1 col-sm-1"></div>
+			<div class="col-xs-10 col-sm-10 cadre-code fond-table encadrement-table" style="overflow-x: auto;">
+			<table border="0" width="100%" cellpadding="0">
 				<tr>
 					<td>
 					<pre style="margin-top: 0.5em; margin-right: 0px; margin-bottom: 0.5em; margin-left: 0px; padding-top: 0px; padding-right: 0px; padding-bottom: 0px; padding-left: 0px; line-height: 1.1em; font-family: monospace; color: rgb(0, 0, 0); font-style: normal; font-variant: normal; font-weight: normal; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; background-color: rgb(246, 246, 246); "><span class="c1" style="line-height: 13px; color: rgb(102, 153, 51); font-style: italic; "><span style="font-size: 9pt">; To run this program, install Racket http://racket-lang.org/download </span></span><span style="font-size: 9pt">
@@ -287,6 +313,8 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 					</td>
 				</tr>
 			</table>
+			</div>
+			<div class="col-xs-1 col-sm-1"></div>
 		</div>
 		</td>
 	</tr>
@@ -295,7 +323,6 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 		&nbsp;</td>
 	</tr>
 	</table>
-  </div>	
 
 <p><br></p>
 							   				  
@@ -307,6 +334,7 @@ Et cliquez sur le bouton <i>Exécuter</i>.</p>
 			</div><div class="row"><p class="numero-page">page 33</p>	
  
 </div></div>
+</div>
 			
 
 
