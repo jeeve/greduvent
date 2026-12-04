@@ -129,7 +129,7 @@
 				<div class="col-xs-12 col-sm-10 fond">
                 <br><br>
                   <p align="center">
-                     <img alt="Préfailles - photo André J." title="Préfailles - photo André J. (je suis dessus)" src="images/bateau-prefailles.jpg" class="img-responsive ombre-image" />
+                     <img alt="Plage Margarethe - Préfailles - photo André J." title="Plage Margarethe - Préfailles - photo André J. (je suis dessus)" src="images/bateau-prefailles.jpg" class="img-responsive ombre-image" />
                   </p>
 				</div>
 				</div>
