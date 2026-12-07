@@ -719,7 +719,18 @@ function visuGPX(id, url, visuGpxOptions) {
       markerVitesse.setTooltipContent($("#" + id + " " + ".vitesse").text());
     }
 
-    $("#" + id + " " + ".carte .time").text(txy[i][0]);
+    var dLocale = new Date(txy[i][0]);
+    $("#" + id + " " + ".carte .time").text(
+      isNaN(dLocale.getTime())
+        ? txy[i][0]
+        : dLocale.toLocaleString("fr-FR", {
+            day: "2-digit",
+            month: "2-digit",
+            year: "numeric",
+            hour: "2-digit",
+            minute: "2-digit",
+          })
+    );
 
     if (typeof visuGpxOptions.mode !== "rando") {
       affichePhotoPosition(txy[i][1], txy[i][2]);
