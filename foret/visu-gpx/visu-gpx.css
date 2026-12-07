@@ -113,13 +113,17 @@ td {
 
 .fenetre {
   display: none;
-  margin-top: 15px;
-  margin-bottom: 15px;
-  padding-left: 15px;
+  margin-top: 6px;
+  margin-bottom: 6px;
+  padding-left: 8px;
 }
 
 .magneto {
-  margin: 15px;
+  margin: 6px 8px;
+}
+
+.control td {
+  padding: 2px 4px;
 }
 
 .fenetre-magneto {
@@ -186,8 +190,8 @@ td {
 
 .stats {
   display: none;
-  padding-left: 15px;
-  padding-bottom: 10px;
+  padding-left: 8px;
+  padding-bottom: 6px;
 }
 
 .time {
