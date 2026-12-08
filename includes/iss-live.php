@@ -4,7 +4,7 @@
 // La NASA relance régulièrement ce direct sous un nouvel identifiant :
 // on le récupère donc dynamiquement, avec un cache d'une heure et un identifiant de secours.
 function iss_live_video_id() {
-	$secours = 'ROboUHfPUrU';
+	$secours = 'zY-ep8L9KGQ';
 	$cache = sys_get_temp_dir() . '/greduvent-iss-live.txt';
 
 	if (is_file($cache) && time() - filemtime($cache) < 3600) {
@@ -14,16 +14,34 @@ function iss_live_video_id() {
 		}
 	}
 
+	$url = 'https://www.youtube.com/@NASA/live';
+	$headers = array('Accept-Language: fr', 'Cookie: SOCS=CAI; CONSENT=YES+');
+
 	$ctx = stream_context_create(array('http'=>
 		array(
 			'timeout' => 5,
-			'header' => "Accept-Language: fr\r\nCookie: SOCS=CAI; CONSENT=YES+\r\n",
+			'header' => implode("\r\n", $headers) . "\r\n",
 		)
 	));
+	$contents = @file_get_contents($url, false, $ctx);
 
-	$contents = @file_get_contents('https://www.youtube.com/@NASA/live', false, $ctx);
+	// certains hébergeurs désactivent allow_url_fopen : on tente alors cURL
+	if ($contents === false && function_exists('curl_init')) {
+		$ch = curl_init($url);
+		curl_setopt_array($ch, array(
+			CURLOPT_RETURNTRANSFER => true,
+			CURLOPT_FOLLOWLOCATION => true,
+			CURLOPT_TIMEOUT => 5,
+			CURLOPT_HTTPHEADER => $headers,
+		));
+		$contents = curl_exec($ch);
+		curl_close($ch);
+	}
 
-	if ($contents !== false && preg_match('#<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([\w-]{11})"#', $contents, $m)) {
+	if ($contents !== false && (
+		preg_match('#<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([\w-]{11})"#', $contents, $m)
+		|| preg_match('#<meta property="og:url" content="https://www\.youtube\.com/watch\?v=([\w-]{11})"#', $contents, $m)
+	)) {
 		@file_put_contents($cache, $m[1]);
 		return $m[1];
 	}
